@@ -1,13 +1,12 @@
 # Sky-Instrument
-光遇乐器音源插件
+光遇乐器音源插件，仅供学习使用。
+音源采样来自 Bilibili @星联小亮（原视频链接：【【Sky光遇】光遇乐器音频整合包丨FL Studio与Sky Studio（待更新）-哔哩哔哩】 https://b23.tv/zIRG593）
+插件由ai辅助搭建
 
 ### 光遇十五键采样音源 & 谱面工坊
 
 > 一个原生 VST3 插件：在 DAW 里把 MIDI / 编曲轨道变成光遇 15 键图谱，在线编辑、用真实 Sky 乐器采样试听，并导出 Sky Studio 可打开的 TXT、3:4 竖版十五键图 PDF/PNG 与数字简谱。
 
-> 项目名为 **Sky Instrument**；插件二进制、安装目录与 CMake 目标沿用 `Sky Instruments.vst3` / `SkyInstruments_VST3`，下方安装与构建命令中的文件名均以实际产物为准。
-
-![15-Key Chart Editor](docs/screenshots/chart.png)
 
 <p align="center">
   <img src="docs/screenshots/sampler.png" width="100%" alt="Sky Instruments Sampler 与 8 音乐器 1/2/5/6 映射">
