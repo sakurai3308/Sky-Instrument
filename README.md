@@ -17,7 +17,7 @@
 ## 功能特性
 
 ### 🎹 采样音源（Sampler）
-- 支持 **29 套 Sky Instruments 乐器采样**（Piano、Flute、Harp、Guitar、Violin、Xylophone、Disc、Bell、Drum 等）。
+- 支持 **29 套 Sky Instruments 乐器采样（截止2023年）**（Piano、Flute、Harp、Guitar、Violin、Xylophone、Disc、Bell、Drum 等）。
 - 15 键映射：默认 **Major Scale (15 keys)**，按键位 `Y U I O P / H J K L ; / N M , . /` 对应十五键音阶；另提供 **Chromatic (15 keys)** 半音排列。
 - **8 音自动识别**：只有 8 个有效采样的乐器（Bell O/T、Disc O/T、Drum O/P）自动映射为  
   **前四个采样 → 低音 1、2、5、6；后四个采样 → 中音 1、2、5、6**，按 1/2/5/6 即为原速采样，不再错位变调。
@@ -29,7 +29,7 @@
 - **读取 DAW 当前轨道（实验性功能，目前仍不完善）**：点击 `● Read DAW Track` 后让宿主实时播放一遍编曲轨道，播放结束后自动把捕获到的 MIDI 转成图谱（VST3 无法直接读取宿主静态 MIDI 片段）。该功能目前存在**长休止可能提前结束、变速/变拍号不支持、循环回绕与调式误判**等问题，结果需要人工核对，详见 [Read DAW Track 的已知问题](#read-daw-track-的已知问题功能尚不完善)；要精确结果请优先使用 `Import MIDI (.mid)`。
 - **可视化编辑**：
   - 鼠标左键工具可切换：**Select（选择）/ Draw（书写）/ Erase（擦除）**
-  - 鼠标右键固定为选择模式，**长按音符可拖动**到其它格子/音高
+  - 鼠标右键固定为选择模式，**长按音符可拖动**到其它格子/音高（目前仍不完善）
   - 支持框选、追加选择、单音试听、整曲播放、`> Chord` 当前格和弦试听
 - **自选试听音色**：`Sound:` 下拉框可选择任意 Sky Instruments 乐器作为编辑器试听音色（加载完成前自动用正弦波兜底）。
 - 每个格子保留原始 MIDI 的全部音符，不限制每格音数（最多 15 键）。
@@ -38,8 +38,6 @@
 - **Sky Studio TXT**：UTF-16 LE BOM 的 Sky Studio JSON 格式（`songNotes[{time, key: "1Key0..1Key14"}]`），可直接导入 Sky Studio。
 - **十五键图 PDF / PNG**：**3:4 竖版 1800×2400**，极简黑白纯方格谱面，4×8 格/页，适合手机查看。
 - **数字简谱 PDF / PNG**：**3:4 竖版**，数字 1–7、高低音点、调号 `1 = X`、BPM、小节线与声部分行。
-
-示例产物：[十五键图谱例 PDF](docs/example-chart.pdf) · [数字简谱例 PDF](docs/example-jianpu.pdf)
 
 ### ⌨️ 常用快捷键
 
