@@ -7,11 +7,6 @@
 
 > 一个原生 VST3 插件：在 DAW 里把 MIDI / 编曲轨道变成光遇 15 键图谱，在线编辑、用真实 Sky 乐器采样试听，并导出 Sky Studio 可打开的 TXT、3:4 竖版十五键图 PDF/PNG 与数字简谱。
 
-
-<p align="center">
-  <img src="docs/screenshots/sampler.png" width="100%" alt="Sky Instruments Sampler 与 8 音乐器 1/2/5/6 映射">
-</p>
-
 ---
 
 ## 功能特性
@@ -26,7 +21,7 @@
 
 ### 🎼 十五键图谱编辑器（15-Key Chart）
 - **导入 MIDI**：`Import .mid → 15-Key Chart`，也可直接把 `.mid` 文件拖进窗口；自动检测调式、BPM、拍号并转换为 15 键图谱。
-- **读取 DAW 当前轨道（实验性功能，目前仍不完善）**：点击 `● Read DAW Track` 后让宿主实时播放一遍编曲轨道，播放结束后自动把捕获到的 MIDI 转成图谱（VST3 无法直接读取宿主静态 MIDI 片段）。该功能目前存在**长休止可能提前结束、变速/变拍号不支持、循环回绕与调式误判**等问题，结果需要人工核对，详见 [Read DAW Track 的已知问题](#read-daw-track-的已知问题功能尚不完善)；要精确结果请优先使用 `Import MIDI (.mid)`。
+- **读取 DAW 当前轨道（实验性功能，目前仍不完善）**：点击 `● Read DAW Track` 后让宿主实时播放一遍编曲轨道，播放结束后自动把捕获到的 MIDI 转成图谱（VST3 无法直接读取宿主静态 MIDI 片段）。此功能目前尚不完善，要精确结果请优先使用 `Import MIDI (.mid)`。
 - **可视化编辑**：
   - 鼠标左键工具可切换：**Select（选择）/ Draw（书写）/ Erase（擦除）**
   - 鼠标右键固定为选择模式，**长按音符可拖动**到其它格子/音高（目前仍不完善）
