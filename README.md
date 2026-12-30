@@ -1,6 +1,6 @@
 # Sky-Instrument
 - 光遇乐器音源插件，仅供学习使用。
-- 音源采样来自 Bilibili @星联小亮（原视频链接：【【Sky光遇】光遇乐器音频整合包丨FL Studio与Sky Studio（待更新）-哔哩哔哩】 https://b23.tv/zIRG593）
+- 音源采样来自 Bilibili @星联小亮（原视频链接：【【Sky光遇】光遇乐器音频整合包丨FL Studio与Sky Studio（待更新）-哔哩哔哩】 https://b23.tv/zIRG593
 - 插件由ai辅助搭建
 
 ### 光遇十五键采样音源 & 谱面工坊
